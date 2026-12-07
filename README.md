@@ -10,7 +10,7 @@ An end-to-end e-commerce storefront built on Shopify for **VASUKI**, curating tr
 ## Storefront & Technical Preview
 
 ### 1. Homepage & Navigation
-![Homepage Banner](shopify-Preview.png)
+![Homepage Banner](Shopify-Preview.png)
 
 ### 2. Curated Collections
 ![Collections](SilkSarees-Dropdown-Menu.png)
