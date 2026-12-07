@@ -10,15 +10,12 @@ An end-to-end e-commerce storefront built on Shopify for **VASUKI**, curating tr
 ## Storefront & Technical Preview
 
 ### 1. Homepage & Navigation
-![Homepage Banner](homepage.png)
+![Homepage Banner](shopify-preview.png)
 
 ### 2. Curated Collections
-![Collections](collections.png)
+![Collections](SilkSarees-Dropdown-Menu.png)
 
-### 3. Product Listing & Visual Merchandising
-![Product Page](product.png)
-
-### 4. Custom HTML/CSS Implementation
+### 3. Custom HTML/CSS Implementation
 ![Custom HTML Code](custom-html-code.png)
 *Implemented custom HTML/CSS formatting in Shopify to structure product specifications, fabric care details, and rich storefront content blocks.*
 
