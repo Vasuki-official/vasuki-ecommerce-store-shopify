@@ -2,6 +2,9 @@
 
 A multi-category Shopify e-commerce storefront built on the **Dawn** theme for **VASUKI**, featuring Indian ethnic wear, silk and designer sarees, jewellery and bangles, kids' ethnic wear, and menswear with pricing in **INR (`₹`)** and **Asia/Kolkata (Chennai)** time zone configuration.
 
+> **Live Storefront Access:** https://vasuki-nle6nja3.myshopify.com/ 
+> **Storefront Password:** `Vasuki`
+
 ## Storefront Banner
 
 Updated homepage hero banner showcasing the **VASUKI** storefront aesthetic, multi-category navigation, and seasonal merchandising.
